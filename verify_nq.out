@@ -1,0 +1,14 @@
+nq class 2: |H| = 5^5 (exact power: true), c^5 = 1: true, time 999ms
+nq class 3: |H| = 5^10 (exact power: true), c^5 = 1: true, time 1264ms
+nq class 4: |H| = 5^20 (exact power: true), c^5 = 1: true, time 1535ms
+nq class 5: |H| = 5^30 (exact power: true), c^5 = 1: true, time 1794ms
+nq class 6: |H| = 5^54 (exact power: true), c^5 = 1: true, time 2057ms
+nq class 7: |H| = 5^83 (exact power: true), c^5 = 1: true, time 2432ms
+nq class 8: |H| = 5^117 (exact power: true), c^5 = 1: true, time 2867ms
+nq class 9: |H| = 5^168 (exact power: true), c^5 = 1: true, time 3707ms
+nq class 10: |H| = 5^189 (exact power: true), c^5 = 1: true, time 5531ms
+nq class 11: |H| = 5^202 (exact power: true), c^5 = 1: true, time 8304ms
+nq class 12: |H| = 5^209 (exact power: true), c^5 = 1: true, time 11763ms
+nq class 13: |H| = 5^209 (exact power: true), c^5 = 1: true, time 15093ms
+NQ STABLE at class 12: largest nilpotent quotient has order 5^
+209, c^5 = 1: true

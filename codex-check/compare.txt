@@ -1,0 +1,14 @@
+class  1: Codex cumulative dimension   3, nq exponent not reached
+class  2: Codex cumulative dimension   5, nq exponent   5  agrees
+class  3: Codex cumulative dimension  10, nq exponent  10  agrees
+class  4: Codex cumulative dimension  20, nq exponent  20  agrees
+class  5: Codex cumulative dimension  30, nq exponent  30  agrees
+class  6: Codex cumulative dimension  54, nq exponent  54  agrees
+class  7: Codex cumulative dimension  83, nq exponent  83  agrees
+class  8: Codex cumulative dimension 117, nq exponent 117  agrees
+class  9: Codex cumulative dimension 168, nq exponent 168  agrees
+class 10: Codex cumulative dimension 189, nq exponent 189  agrees
+class 11: Codex cumulative dimension 202, nq exponent 202  agrees
+class 12: Codex cumulative dimension 209, nq exponent 209  agrees
+class 13: Codex cumulative dimension 209, nq exponent 209  agrees
+ALL AGREE

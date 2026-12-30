@@ -1,0 +1,16 @@
+3.11.9
+degree columns relations retained
+2 9 7 2
+3 6 1 5
+4 15 5 10
+5 30 20 10
+6 30 6 24
+7 72 43 29
+8 87 53 34
+9 102 51 51
+10 153 132 21
+11 63 50 13
+12 39 32 7
+13 21 21 0
+VERIFIED: degree 13 is zero
+seconds 14.436482

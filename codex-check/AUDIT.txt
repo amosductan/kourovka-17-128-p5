@@ -1,0 +1,13 @@
+== rollout-2026-12-29T08-55-31-01a2c215-af80-7943-a4ac-0fc18bb660a6.jsonl
+   tool calls: 40
+   paths outside work folder: none
+   programs referenced: none
+   folder escapes (.., ~, home variables): ['cd /']
+   forbidden-word hits: 0
+== rollout-2026-12-29T09-09-44-01a2c222-b6ff-7af3-b6f0-e005368ef8e2.jsonl
+   tool calls: 15
+   paths outside work folder: none
+   programs referenced: none
+   folder escapes (.., ~, home variables): none
+   forbidden-word hits: 0
+RESULT: READ THE ITEMS ABOVE (2 transcript(s))

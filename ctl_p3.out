@@ -1,0 +1,20 @@
+Syntax warning: Unbound global variable in ctl_p3.g:36
+    ims := List([1..3], x -> Image(epi, Q.(x)));
+                                   ^^^
+Syntax warning: Unbound global variable in ctl_p3.g:36
+    ims := List([1..3], x -> Image(epi, Q.(x)));
+                                        ^
+class 1 round 1: log5|G| = 3, new relators 0, total 0, time 711ms
+CLASS 1 DONE: log5|G| = 3, p-class 1, index of T = 9, order of c = 
+3, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 0, time 713ms
+class 2 round 1: log5|G| = 6, new relators 40, total 40, time 715ms
+class 2 round 2: log5|G| = 5, new relators 0, total 40, time 854ms
+CLASS 2 DONE: log5|G| = 5, p-class 2, index of T = 9, order of c = 
+3, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 40, time 867ms
+class 3 round 1: log5|G| = 5, new relators 0, total 40, time 1006ms
+CLASS 3 DONE: log5|G| = 5, p-class 2, index of T = 9, order of c = 
+3, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 40, time 1013ms
+TERMINATED: group has p-class 2

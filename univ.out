@@ -1,0 +1,66 @@
+Syntax warning: Unbound global variable in univ.g:35
+    ims := List([1..3], x -> Image(epi, Q.(x)));
+                                   ^^^
+Syntax warning: Unbound global variable in univ.g:35
+    ims := List([1..3], x -> Image(epi, Q.(x)));
+                                        ^
+class 1 round 1: log5|G| = 3, new relators 0, total 0, time 843ms
+CLASS 1 DONE: log5|G| = 3, p-class 1, index of T = 25, order of c = 
+5, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 0, time 851ms
+class 2 round 1: log5|G| = 6, new relators 40, total 40, time 858ms
+class 2 round 2: log5|G| = 5, new relators 0, total 40, time 1129ms
+CLASS 2 DONE: log5|G| = 5, p-class 2, index of T = 25, order of c = 
+5, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 40, time 1138ms
+class 3 round 1: log5|G| = 10, new relators 0, total 40, time 1491ms
+CLASS 3 DONE: log5|G| = 10, p-class 3, index of T = 25, order of c = 
+5, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 40, time 1511ms
+class 4 round 1: log5|G| = 20, new relators 0, total 40, time 2012ms
+CLASS 4 DONE: log5|G| = 20, p-class 4, index of T = 25, order of c = 
+5, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 40, time 2064ms
+class 5 round 1: log5|G| = 30, new relators 0, total 40, time 3190ms
+CLASS 5 DONE: log5|G| = 30, p-class 5, index of T = 25, order of c = 
+5, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 40, time 3319ms
+class 6 round 1: log5|G| = 54, new relators 0, total 40, time 6889ms
+CLASS 6 DONE: log5|G| = 54, p-class 6, index of T = 25, order of c = 
+5, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 40, time 7320ms
+class 7 round 1: log5|G| = 86, new relators 40, total 80, time 7546ms
+class 7 round 2: log5|G| = 83, new relators 0, total 80, time 19390ms
+CLASS 7 DONE: log5|G| = 83, p-class 7, index of T = 25, order of c = 
+5, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 80, time 20687ms
+class 8 round 1: log5|G| = 117, new relators 0, total 80, time 55318ms
+CLASS 8 DONE: log5|G| = 117, p-class 8, index of T = 25, order of c = 
+5, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 80, time 59151ms
+class 9 round 1: log5|G| = 195, new relators 40, total 120, time 62519ms
+class 9 round 2: log5|G| = 168, new relators 0, total 120, time 178539ms
+CLASS 9 DONE: log5|G| = 168, p-class 9, index of T = 25, order of c = 
+5, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 120, time 191142ms
+class 10 round 1: log5|G| = 274, new relators 40, total 160, time 205217ms
+class 10 round 2: log5|G| = 234, new relators 40, total 200, time 218804ms
+class 10 round 3: log5|G| = 194, new relators 40, total 240, time 223461ms
+class 10 round 4: log5|G| = 189, new relators 0, total 240, time 429122ms
+CLASS 10 DONE: log5|G| = 189, p-class 10, index of T = 25, order of c = 
+5, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 240, time 451878ms
+class 11 round 1: log5|G| = 203, new relators 40, total 280, time 461175ms
+class 11 round 2: log5|G| = 202, new relators 0, total 280, time 913123ms
+CLASS 11 DONE: log5|G| = 202, p-class 11, index of T = 25, order of c = 
+5, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 280, time 962170ms
+class 12 round 1: log5|G| = 209, new relators 0, total 280, time 1680019ms
+CLASS 12 DONE: log5|G| = 209, p-class 12, index of T = 25, order of c = 
+5, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 280, time 1757165ms
+class 13 round 1: log5|G| = 209, new relators 0, total 280, time 2535269ms
+CLASS 13 DONE: log5|G| = 209, p-class 12, index of T = 25, order of c = 
+5, uniform check: outside-T failures 0/2000, elements of T of order > 5: 
+0/2000, relators 280, time 2622163ms
+TERMINATED: group has p-class 12

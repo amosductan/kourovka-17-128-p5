@@ -1,0 +1,48 @@
+Syntax warning: Unbound global variable in univ_nq.g:35
+    ims := List(nqrec.Images, w -> NqPcpElementByWord(coll, w));
+                                                      ^^^^
+class 1 round 1: log_p|H| = infinite, new relators 40, total 40, time 623ms
+class 1 round 2: log_p|H| = 3, new relators 0, total 40, time 1332ms
+CLASS 1 DONE: log_p|H| = 3, order of c = 5, uniform check: outside-T failures 
+0/1000, elements of T of order > p: 0/1000, relators 40, time 1429ms
+class 2 round 1: log_p|H| = 5, new relators 0, total 40, time 2200ms
+CLASS 2 DONE: log_p|H| = 5, order of c = 5, uniform check: outside-T failures 
+0/1000, elements of T of order > p: 0/1000, relators 40, time 2328ms
+class 3 round 1: log_p|H| = 10, new relators 0, total 40, time 3326ms
+CLASS 3 DONE: log_p|H| = 10, order of c = 
+5, uniform check: outside-T failures 0/1000, elements of T of order > p: 
+0/1000, relators 40, time 3560ms
+class 4 round 1: log_p|H| = 20, new relators 0, total 40, time 5084ms
+CLASS 4 DONE: log_p|H| = 20, order of c = 
+5, uniform check: outside-T failures 0/1000, elements of T of order > p: 
+0/1000, relators 40, time 5562ms
+class 5 round 1: log_p|H| = 30, new relators 0, total 40, time 8459ms
+CLASS 5 DONE: log_p|H| = 30, order of c = 
+5, uniform check: outside-T failures 0/1000, elements of T of order > p: 
+0/1000, relators 40, time 9537ms
+class 6 round 1: log_p|H| = 54, new relators 0, total 40, time 17076ms
+CLASS 6 DONE: log_p|H| = 54, order of c = 
+5, uniform check: outside-T failures 0/1000, elements of T of order > p: 
+0/1000, relators 40, time 19448ms
+class 7 round 1: log_p|H| = 86, new relators 40, total 80, time 19816ms
+class 7 round 2: log_p|H| = 83, new relators 0, total 80, time 42202ms
+CLASS 7 DONE: log_p|H| = 83, order of c = 
+5, uniform check: outside-T failures 0/1000, elements of T of order > p: 
+0/1000, relators 80, time 48098ms
+class 8 round 1: log_p|H| = 117, new relators 0, total 80, time 117127ms
+CLASS 8 DONE: log_p|H| = 117, order of c = 
+5, uniform check: outside-T failures 0/1000, elements of T of order > p: 
+0/1000, relators 80, time 132491ms
+class 9 round 1: log_p|H| = 196, new relators 40, total 120, time 137543ms
+class 9 round 2: log_p|H| = 168, new relators 0, total 120, time 418784ms
+CLASS 9 DONE: log_p|H| = 168, order of c = 
+5, uniform check: outside-T failures 0/1000, elements of T of order > p: 
+0/1000, relators 120, time 471104ms
+class 10 round 1: log_p|H| = 275, new relators 40, total 160, time 494595ms
+class 10 round 2: log_p|H| = 235, new relators 40, total 200, time 510110ms
+class 10 round 3: log_p|H| = 195, new relators 40, total 240, time 519200ms
+class 10 round 4: log_p|H| = 189, new relators 0, total 240, time 1097334ms
+CLASS 10 DONE: log_p|H| = 189, order of c = 
+5, uniform check: outside-T failures 0/1000, elements of T of order > p: 
+0/1000, relators 240, time 1200935ms
+class 11 round 1: log_p|H| = 203, new relators 40, total 280, time 1222035ms

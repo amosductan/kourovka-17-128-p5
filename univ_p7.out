@@ -1,0 +1,41 @@
+Syntax warning: Unbound global variable in univ_p7.g:36
+    ims := List([1..3], x -> Image(epi, Q.(x)));
+                                   ^^^
+Syntax warning: Unbound global variable in univ_p7.g:36
+    ims := List([1..3], x -> Image(epi, Q.(x)));
+                                        ^
+class 1 round 1: log_p|G| = 3, new relators 0, total 0, time 960ms
+CLASS 1 DONE: log_p|G| = 3, p-class 1, index of T = 49, order of c = 
+7, uniform check: outside-T failures 0/2000, elements of T of order > p: 
+0/2000, relators 0, time 966ms
+class 2 round 1: log_p|G| = 6, new relators 40, total 40, time 1004ms
+class 2 round 2: log_p|G| = 5, new relators 0, total 40, time 1548ms
+CLASS 2 DONE: log_p|G| = 5, p-class 2, index of T = 49, order of c = 
+7, uniform check: outside-T failures 0/2000, elements of T of order > p: 
+0/2000, relators 40, time 1563ms
+class 3 round 1: log_p|G| = 10, new relators 0, total 40, time 2273ms
+CLASS 3 DONE: log_p|G| = 10, p-class 3, index of T = 49, order of c = 
+7, uniform check: outside-T failures 0/2000, elements of T of order > p: 
+0/2000, relators 40, time 2307ms
+class 4 round 1: log_p|G| = 20, new relators 0, total 40, time 3551ms
+CLASS 4 DONE: log_p|G| = 20, p-class 4, index of T = 49, order of c = 
+7, uniform check: outside-T failures 0/2000, elements of T of order > p: 
+0/2000, relators 40, time 3631ms
+class 5 round 1: log_p|G| = 44, new relators 0, total 40, time 7594ms
+CLASS 5 DONE: log_p|G| = 44, p-class 5, index of T = 49, order of c = 
+7, uniform check: outside-T failures 0/2000, elements of T of order > p: 
+0/2000, relators 40, time 7897ms
+class 6 round 1: log_p|G| = 94, new relators 0, total 40, time 25549ms
+CLASS 6 DONE: log_p|G| = 94, p-class 6, index of T = 49, order of c = 
+7, uniform check: outside-T failures 0/2000, elements of T of order > p: 
+0/2000, relators 40, time 26834ms
+class 7 round 1: log_p|G| = 189, new relators 40, total 80, time 29360ms
+class 7 round 2: log_p|G| = 187, new relators 0, total 80, time 108608ms
+CLASS 7 DONE: log_p|G| = 187, p-class 7, index of T = 49, order of c = 
+7, uniform check: outside-T failures 0/2000, elements of T of order > p: 
+0/2000, relators 80, time 114260ms
+class 8 round 1: log_p|G| = 407, new relators 0, total 80, time 503136ms
+CLASS 8 DONE: log_p|G| = 407, p-class 8, index of T = 49, order of c = 
+7, uniform check: outside-T failures 0/2000, elements of T of order > p: 
+0/2000, relators 80, time 528896ms
+class 9 round 1: log_p|G| = 874, new relators 40, total 120, time 567803ms

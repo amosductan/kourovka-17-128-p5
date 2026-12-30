@@ -1,0 +1,50 @@
+Syntax warning: Unbound global variable in ctl_hvl.g:30
+    ims := List([1..3], x -> Image(epi, Q.(x)));
+                                   ^^^
+Syntax warning: Unbound global variable in ctl_hvl.g:30
+    ims := List([1..3], x -> Image(epi, Q.(x)));
+                                        ^
+class 1 round 1: log_p|G| = 3, new relators 0, total 0, time 661ms
+CLASS 1 DONE: log_p|G| = 3, p-class 1, index of M = 25, order of c = 
+5, uniform check: outside-M failures 0/2000, relators 0, time 666ms
+class 2 round 1: log_p|G| = 9, new relators 40, total 40, time 672ms
+class 2 round 2: log_p|G| = 6, new relators 0, total 40, time 722ms
+CLASS 2 DONE: log_p|G| = 6, p-class 2, index of M = 25, order of c = 
+5, uniform check: outside-M failures 0/2000, relators 40, time 731ms
+class 3 round 1: log_p|G| = 13, new relators 0, total 40, time 784ms
+CLASS 3 DONE: log_p|G| = 13, p-class 3, index of M = 25, order of c = 
+5, uniform check: outside-M failures 0/2000, relators 40, time 806ms
+class 4 round 1: log_p|G| = 28, new relators 0, total 40, time 903ms
+CLASS 4 DONE: log_p|G| = 28, p-class 4, index of M = 25, order of c = 
+5, uniform check: outside-M failures 0/2000, relators 40, time 959ms
+class 5 round 1: log_p|G| = 52, new relators 40, total 80, time 983ms
+class 5 round 2: log_p|G| = 49, new relators 0, total 80, time 1234ms
+CLASS 5 DONE: log_p|G| = 49, p-class 5, index of M = 25, order of c = 
+5, uniform check: outside-M failures 0/2000, relators 80, time 1430ms
+class 6 round 1: log_p|G| = 95, new relators 0, total 80, time 2420ms
+CLASS 6 DONE: log_p|G| = 95, p-class 6, index of M = 25, order of c = 
+5, uniform check: outside-M failures 0/2000, relators 80, time 3197ms
+class 7 round 1: log_p|G| = 173, new relators 40, total 120, time 3477ms
+class 7 round 2: log_p|G| = 167, new relators 0, total 120, time 7518ms
+CLASS 7 DONE: log_p|G| = 167, p-class 7, index of M = 25, order of c = 
+5, uniform check: outside-M failures 0/2000, relators 120, time 10550ms
+class 8 round 1: log_p|G| = 319, new relators 40, total 160, time 12732ms
+class 8 round 2: log_p|G| = 279, new relators 40, total 200, time 14461ms
+class 8 round 3: log_p|G| = 262, new relators 0, total 200, time 32977ms
+CLASS 8 DONE: log_p|G| = 262, p-class 8, index of M = 25, order of c = 
+5, uniform check: outside-M failures 0/2000, relators 200, time 46437ms
+class 9 round 1: log_p|G| = 476, new relators 40, total 240, time 57040ms
+class 9 round 2: log_p|G| = 438, new relators 40, total 280, time 68414ms
+class 9 round 3: log_p|G| = 398, new relators 40, total 320, time 74944ms
+class 9 round 4: log_p|G| = 370, new relators 0, total 320, time 133959ms
+CLASS 9 DONE: log_p|G| = 370, p-class 9, index of M = 25, order of c = 
+25, uniform check: outside-M failures 0/2000, relators 320, time 182246ms
+class 10 round 1: log_p|G| = 616, new relators 40, total 360, time 213921ms
+class 10 round 2: log_p|G| = 577, new relators 40, total 400, time 245609ms
+class 10 round 3: log_p|G| = 537, new relators 40, total 440, time 283817ms
+class 10 round 4: log_p|G| = 498, new relators 40, total 480, time 319243ms
+class 10 round 5: log_p|G| = 459, new relators 40, total 520, time 339751ms
+class 10 round 6: log_p|G| = 419, new relators 40, total 560, time 346743ms
+class 10 round 7: log_p|G| = 413, new relators 0, total 560, time 468865ms
+CLASS 10 DONE: log_p|G| = 413, p-class 10, index of M = 25, order of c = 
+25, uniform check: outside-M failures 0/2000, relators 560, time 567644ms

@@ -1,0 +1,5 @@
+Kourovka Notebook, 21st edition (arXiv:1401.0300v52, 14 Dec 2026), Problem 17.128, listed as open:
+
+17.128. Let T be a finite p-group admitting an elementary abelian group of automorphisms A of order p^2 such that
+in the semidirect product P = TA every element of P \ T has order p. Does it follow that T is of exponent p?
+E. Jabara
